@@ -1,0 +1,8 @@
+torch>=1.12.0
+torchvision
+tqdm
+opencv-python
+Pillow
+scikit-learn
+pdf2image
+matplotlib
