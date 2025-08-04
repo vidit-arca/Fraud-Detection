@@ -1,24 +1,29 @@
-# Python
+# Byte-compiled Python files
 __pycache__/
 *.py[cod]
 *.pyo
 *.pyd
-*.pyc
-*.env
-*.venv
+
+# Virtual environment
 env/
-venv/
-ENV/
-VENV/
-*.egg-info/
-dist/
-build/
+.venv/
 
-# Jupyter Notebooks
-.ipynb_checkpoints
+# Dataset folder
+dataset/
 
-# VSCode
+# Model artifacts and checkpoints
+modelv1/
+best_model.pth
+
+# Temporary images
+temp_images/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE config
 .vscode/
+.idea/
 
 # macOS
 .DS_Store
@@ -26,21 +31,23 @@ build/
 # Logs
 *.log
 
-# Environment variables
-.env
-
 # Data files
 *.csv
 *.xlsx
 *.db
 
-# Test outputs
+# Test coverage
 htmlcov/
 .coverage
 *.cover
 *.py,cover
 
-# Others
+# Backup and temp files
 *.bak
 *.swp
 *.tmp
+*~
+
+# Dependency lock files
+Pipfile.lock
+poetry.lock
